@@ -51,7 +51,7 @@ I love solving real-world problems with data.
 
 ### 💻 Languages
 <p>
-  <img src="https://skillicons.dev/icons?i=python,r,java,sql,mysql" />
+  <img src="https://skillicons.dev/icons?i=python,sql,mysql" />
 </p>
 
 ### 📚 ML / DL
@@ -62,7 +62,7 @@ I love solving real-world problems with data.
 
 ### ⚙ Tools & Platforms
 <p>
-  <img src="https://skillicons.dev/icons?i=aws,gcp,azure,docker,git,github" />
+  <img src="https://skillicons.dev/icons?i=azure,docker,git,github" />
 </p>
 
 ### 📊 Analytics & BI
@@ -82,10 +82,10 @@ I love solving real-world problems with data.
 ## 📫 Connect With Me
 
 <p align="left">
-<a href="https://linkedin.com/in/<your-linkedin>" target="_blank">
+<a href="https://linkedin.com/in/muhammad-amash-waqar" target="_blank">
   <img src="https://skillicons.dev/icons?i=linkedin" />
 </a>
-<a href="mailto:<your-email>" target="_blank">
+<a href="mailto:muhammadamash2001@gmail.com" target="_blank">
   <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
 </a>
 </p>
